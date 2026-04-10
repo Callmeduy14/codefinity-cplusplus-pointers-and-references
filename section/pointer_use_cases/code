@@ -1,0 +1,21 @@
+#include <iostream>
+
+void swap(int* a, int* b)
+{
+    int temporary = *a;
+    *a = *b;
+    *b = temporary;
+}
+
+
+int main() 
+{
+	int first = 100;
+	int second = 0; 
+	
+    swap(&first, &second);
+    
+    std::cout << first << ' ' << second;
+
+    return 0;
+}
